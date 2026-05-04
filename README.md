@@ -3,7 +3,7 @@
 Firstly, this needs to run on HTTPS - so you need to generate a self-signed certificate.
 
 > [!NOTE]
-> To keep MacOS happy with certificates, I recommend using 127.0.0.1 as the common name (CN) for the certificate.
+> To keep MacOS happy with certificates, I recommend using `127.0.0.1` as the common name (CN) for the certificate.
 
 To do this, run the following command
 ```
